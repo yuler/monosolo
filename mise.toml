@@ -1,8 +1,8 @@
 [tools]
-ruby = "3.4.7"
-node = "24.17.0"
+ruby = "4.0.10"
+node = "24.18.0"
 pnpm = "10.14.0"
-gum = "0.17.0"
+gum = "2.0.2"
 overmind = "2.5.1"
 tmux = "3.7b"
 
